@@ -29,7 +29,7 @@
 
 ### 💻 系統需求
 
-- **支援機型**：Apple Silicon Mac (M1/M2/M3 系列) 及 Intel 核心 Mac
+- **支援機型**：Apple Silicon Mac
 - **操作系統**：macOS 11.0 (Big Sur) 或更新版本
 
 ---
@@ -83,7 +83,7 @@
 
 ### 💻 System Requirements
 
-- **Supported Hardware**: Apple Silicon Macs (M1/M2/M3 family) & Intel Macs
+- **Supported Hardware**: Apple Silicon Macs
 - **Supported OS**: macOS 11.0 (Big Sur) or newer
 
 ---
