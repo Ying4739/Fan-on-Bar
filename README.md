@@ -20,7 +20,7 @@
 - **即時溫度監控**：背景即時掃描多個 CPU 溫度感測器，並自動抓取最高溫度顯示於選單列。
 - **自訂警戒溫度**：支援在選單中自由設定防護溫度門檻（50°C - 105°C）。
 - **自動降溫機制**：當 CPU 溫度達到您設定的警戒溫度時，程式會**自動強制開啟風扇全速運轉**，並具備 3°C 的遲滯區間，避免溫度在臨界點來回波動時造成風扇頻繁變速。
-- **白紅雙色閃爍警報**：超溫時，選單列圖示與溫度數值會呈現**白紅動態閃爍**，提供直觀的視覺警示，且不干擾日常工作。
+- **白黑雙色閃爍警報**：超溫時，選單列圖示與溫度數值會呈現**白黑動態閃爍**，提供直觀的視覺警示，且不干擾日常工作。
 
 #### 3. 🌐 雙語即時切換
 - 支援 **繁體中文** 與 **English** 語系，選單內即可即時切換，無須重啟 App。
@@ -74,7 +74,7 @@
 - **Real-time Temp Monitoring**: Periodically scans multiple CPU temperature sensors and displays the peak temperature on the menu bar.
 - **Customizable Warning Temp**: Select your safety threshold from the menu (50°C to 105°C).
 - **Auto-Cooldown Mechanism**: If the CPU temperature hits your warning threshold, the app **automatically triggers full-speed cooling**. Features a 3°C hysteresis range to prevent rapid fan speed changes when temperature fluctuates near the limit.
-- **Blinking Alert**: When overheating is active, the menu bar icon and values will blink in a **white-and-red flashing animation** to alert you without obstructing your workflow.
+- **Blinking Alert**: When overheating is active, the menu bar icon and values will blink in a **white-and-black flashing animation** to alert you without obstructing your workflow.
 
 #### 3. 🌐 Live Bilingual Support
 - Switch between **Traditional Chinese (繁體中文)** and **English** dynamically from the menu, with no restart required.
